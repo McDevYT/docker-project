@@ -1,0 +1,9 @@
+.skin-canvas {
+  aspect-ratio: 1/2;
+}
+
+.cape-canvas {
+  aspect-ratio: 5/8;
+
+  object-fit: contain;
+}

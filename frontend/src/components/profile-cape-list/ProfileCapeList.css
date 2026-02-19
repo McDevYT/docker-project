@@ -1,0 +1,44 @@
+.profile-cape-list-label {
+  width: 100%;
+  min-width: none;
+}
+
+.profile-cape-list-label p {
+  font-size: 20px;
+  width: 100%;
+
+  line-height: 0;
+}
+
+.cape-removed {
+  filter: grayscale(100%) brightness(85%) !important;
+}
+
+.profile-cape-list {
+  width: 100%;
+  display: flex;
+
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--color-background-dark);
+  box-shadow: inset -2px 2px 5px #000000;
+
+  padding: 10px;
+
+  border-radius: 10px;
+}
+
+.profile-cape-list-cape {
+  width: 100px;
+  cursor: pointer;
+  scrollbar-width: none;
+  background: #011120;
+  filter: drop-shadow(0 0 10px #000);
+  transition: scale 0.1s ease-in-out;
+  border-radius: 10px;
+}
+
+.profile-cape-list-cape:active {
+  scale: 0.9;
+}

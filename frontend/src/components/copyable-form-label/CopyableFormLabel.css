@@ -1,0 +1,51 @@
+.copyable-form-label {
+  width: 100%;
+  min-width: none;
+}
+
+.copyable-form-label p {
+  font-size: 20px;
+
+  line-height: 0;
+}
+
+.copyable-form {
+  width: 100%;
+  min-width: none;
+
+  display: flex;
+  overflow-y: hidden;
+  overflow-x: scroll;
+
+  scrollbar-width: none;
+  background: var(--color-background-dark);
+  box-shadow: inset -2px 2px 5px #000000;
+
+  border-radius: 10px;
+}
+
+.copyable-form input {
+  flex: 1;
+  flex-shrink: 1;
+  outline: none;
+  white-space: nowrap;
+  background: none;
+  border: none;
+  width: 0;
+  padding: 10px;
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+.copyable-form button {
+  cursor: pointer;
+  background: var(--color-secondary);
+  border: none;
+  border-radius: 10px;
+  width: 60px;
+  transition: scale 0.2s ease-in-out;
+}
+
+.copyable-form button:active {
+  scale: 0.9;
+}

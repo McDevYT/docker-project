@@ -1,0 +1,43 @@
+.capes-content-section {
+  width: 100%;
+}
+
+.capes-content h1 {
+  width: 100%;
+  text-align: center;
+  text-wrap: wrap;
+  margin-left: auto;
+}
+
+.capes-content {
+  background: var(--color-background);
+  width: 100%;
+  padding: 25px;
+}
+
+.capes-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 100px;
+
+  height: 15vh;
+  gap: 50px;
+  width: 100%;
+}
+
+.capes {
+  width: 100%;
+}
+
+.capes-list {
+  display: flex;
+  justify-content: center;
+  max-width: 1000px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  margin: auto;
+}
