@@ -2,7 +2,7 @@
   "name": "docker-scripts",
   "version": "1.0.0",
   "scripts": {
-    "docker:up": "docker compose -f docker-compose.yml up",
+    "docker:up": "docker compose -f docker-compose.yml up -d",
     "docker:down": "docker compose -f docker-compose.yml down",
     "docker:build": "docker compose -f docker-compose.yml up --build",
     "docker:clean": "docker compose down && docker network prune -f"
